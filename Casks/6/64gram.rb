@@ -1,6 +1,6 @@
 cask "64gram" do
-  version "1.2.1"
-  sha256 "5bc6df26c617bdefe135616a23ae869ca44ce774b6ce65e7a570c02f0a49df2d"
+  version "1.2.3"
+  sha256 "083c4b45c8ae718ef89fc35697899838c26c7364cb63113cd1531391d623c3ae"
 
   url "https://github.com/TDesktop-x64/tdesktop/releases/download/v#{version}/64Gram_#{version}_mac.dmg"
   name "64Gram"
