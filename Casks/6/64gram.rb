@@ -27,9 +27,6 @@ cask "64gram" do
 
   auto_updates true
 
-  # Renamed to avoid conflict with telegram
-  app "Telegram.app", target: "64Gram.app"
-
   zap trash: [
     "~/Library/Application Support/Telegram Desktop",
     "~/Library/Preferences/com.tdesktop.Telegram.plist",
