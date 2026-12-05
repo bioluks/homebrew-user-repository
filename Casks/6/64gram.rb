@@ -25,6 +25,8 @@ cask "64gram" do
     end
   end
 
+  app "64Gram.app"
+
   auto_updates true
 
   zap trash: [
